@@ -1,0 +1,4 @@
+node_modules
+server.log
+pnpm-lock.yaml
+pnpm-workspace.yaml
